@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Gizem</h1>
 <h3 align="center">IT Project Manager with an engineering background, leading digital projects and agile teams in the energy sector.</h3>
 
-- 🚀 I’m currently building the **[Patent Learning Lab](https://github.com/gizemski/patent-learning-lab)**, an interactive e-learning prototype
 - 🧭 I work on **IT project delivery, agile ways of working and tool governance**
 - 👯 I’m open to collaborating on **digital learning and energy-sector projects**
 - 📝 I regularly write articles on [medium.com/@gizemyorur](https://medium.com/@gizemyorur)
